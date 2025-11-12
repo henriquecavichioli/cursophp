@@ -1,0 +1,74 @@
+# ===============================
+# SISTEMAS E AMBIENTES
+# ===============================
+# Pastas de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Pastas do VSCode e IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# ===============================
+# PHP
+# ===============================
+# Cache e logs
+/vendor/
+composer.lock
+composer.phar
+*.log
+*.cache
+*.tmp
+*.bak
+
+# Sessões e arquivos temporários
+*.swp
+*.swo
+*.~*
+*.session
+*.pid
+
+# Configurações sensíveis
+.env
+.env.local
+.env.production
+.env.development
+config.php
+conexao-local.php
+
+# ===============================
+# DOCKER
+# ===============================
+# Volumes e dados persistentes
+mysql_data/
+docker-compose.override.yml
+*.pid
+*.sock
+
+# ===============================
+# SISTEMAS OPERACIONAIS
+# ===============================
+# Arquivos de sistema do Linux/WSL
+lost+found/
+*.orig
+
+# ===============================
+# OUTROS
+# ===============================
+# Arquivos de backup e exportação
+*.sql
+*.zip
+*.tar
+*.gz
+
+# ===============================
+# FRONT-END
+# ===============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
